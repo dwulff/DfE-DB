@@ -18,4 +18,4 @@ https://doi.org/10.1371/journal.pcbi.1005090
     - only has 206 participants in raw data, while reported 207 in paper
 
 
-- the raw data is also published at https://github.com/wkool/tradeoffs.
+- the raw data is published at https://github.com/wkool/tradeoffs.
